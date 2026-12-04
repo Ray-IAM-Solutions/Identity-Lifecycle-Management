@@ -8,23 +8,15 @@ The objective is not just to create and delete accounts. It is to demonstrate ho
 
 <p align="center">
 Joiner-New HR Employee: <br/>
-<img src="https://i.imgur.com/78NTbqo.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/kKMcTDQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 User Properties of The New HR Employee:  <br/>
 <img src="https://i.imgur.com/gKliNke.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Configuring NTFS Permissions on Admin Folder: <br/>
-<img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Test Access Granted Using Windows 10 Domain Client:  <br/>
-<img src="https://i.imgur.com/UMW9SJi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Confirmation Test That Unauthorized Departments Cannot Access Other Departmental Folder:  <br/>
-<img src="https://i.imgur.com/Afe3QvF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Joiner GG_HR Security Group Membership: <br/>
+<img src="https://i.imgur.com/yO3aOio.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 </p>
