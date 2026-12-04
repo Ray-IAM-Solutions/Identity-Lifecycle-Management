@@ -16,7 +16,7 @@ User Properties of The New HR Employee:  <br/>
 <br />
 <br />
 Joiner GG_HR Security Group Membership: <br/>
-<img src="https://i.imgur.com/yO3aOio.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/Yx28LAg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 </p>
