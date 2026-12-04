@@ -1,5 +1,8 @@
 # Identity-Lifecycle-Management
-Showcasing how Identity Lifecycle Management safeguards business operations by securing employee identities, enforcing appropriate access controls, reducing security risks, and improving operational efficiency across the organization.
+This phase demonstrates how an organization securely manages employee identities throughout the employment lifecycle using Windows Server 2019 Active Directory Domain Services (AD DS).
+
+I am simulating three real-world HR and IT scenarios: Joiner, Mover and Leaver (JML).
+The objective is not just to create and delete accounts. It is to demonstrate how IAM protects business resources, enforces least-privilege access, prevents unauthorized access and ensures employees have the correct permissions as their responsibilities change.
 
 # Program Walk-Through:
 
