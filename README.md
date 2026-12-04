@@ -7,12 +7,12 @@ The objective is not just to create and delete accounts. It is to demonstrate ho
 # Program Walk-Through:
 
 <p align="center">
-Four Shared Folders on The Network: <br/>
-<img src="https://i.imgur.com/E8SykYS.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Joiner-New HR Employee: <br/>
+<img src="https://i.imgur.com/78NTbqo.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Sharing Admin Security Group (GG_Admin) Folder Over a Network:  <br/>
-<img src="https://i.imgur.com/dmf1wTP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+User Properties of The New HR Employee:  <br/>
+<img src="https://i.imgur.com/gKliNke.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Configuring NTFS Permissions on Admin Folder: <br/>
