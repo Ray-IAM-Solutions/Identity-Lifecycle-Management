@@ -27,6 +27,26 @@ Joiner GG_HR Security Group Membership: <br/>
 <img src="https://i.imgur.com/QHltCOj.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+   Mover: Getting an error in an attempt to move Peter Sesay from the HR security group to the Finance security group: <br/>
+<img src="https://i.imgur.com/N0UemBh.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+    Mover: The error was the result of protecting the user from accidental deletion. I therefore unchecked the box to allow the move of the user: <br/>
+<img src="https://i.imgur.com/s7HX7vz.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+     Mover: Confirmation that the user, Peter Sesay, is no longer a member of the HR group: <br/>
+<img src="https://i.imgur.com/lTuerWO.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+      Mover: User, Peter Sesay, is now successfully moved to the Finance Department and security group: <br/>
+<img src="https://i.imgur.com/NJLWbVv.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+       Mover: Updating the properties of the newly moved employee, Peter Sesay, to the Finance Department and security group: <br/>
+<img src="https://i.imgur.com/oRf1aaa.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 </p>
 
 <!--
