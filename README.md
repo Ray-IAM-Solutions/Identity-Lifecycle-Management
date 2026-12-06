@@ -19,6 +19,10 @@ Joiner GG_HR Security Group Membership: <br/>
 <img src="https://i.imgur.com/Yx28LAg.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+ Mover: Moving Peter Sesay from HR to Finance Department: <br/>
+<img src="https://i.imgur.com/vHEhkMB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 </p>
 
 <!--
