@@ -23,6 +23,10 @@ Joiner GG_HR Security Group Membership: <br/>
 <img src="https://i.imgur.com/vHEhkMB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+  Mover: To confirm the removal of Peter Sesay from the HR security group to the Finance security group: <br/>
+<img src="https://i.imgur.com/QHltCOj.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
 </p>
 
 <!--
