@@ -47,6 +47,15 @@ Joiner GG_HR Security Group Membership: <br/>
 <img src="https://i.imgur.com/oRf1aaa.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+       Leaver: Account disabled for employee, Peter Sesay, in the Finance Department: <br/>
+<img src="https://i.imgur.com/HNcu1qK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+       Leaver: Removing group membership from the Finance Department security group: <br/>
+<img src="https://i.imgur.com/q2kQle1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+ 
 </p>
 
 <!--
