@@ -55,6 +55,18 @@ Joiner GG_HR Security Group Membership: <br/>
 <img src="https://i.imgur.com/q2kQle1.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
+       Leaver: Account moved to Disabled Accounts: <br/>
+<img src="https://i.imgur.com/TsZsn67.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+       Leaver: Access permission verified that Peter Sesay is no longer a member of the Finance security group: <br/>
+<img src="https://i.imgur.com/3JOjF21.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+       Leaver: Reviewing permission and group assignment for the disabled account for Peter Sesay: <br/>
+<img src="https://i.imgur.com/3wJC16L.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
  
 </p>
 
