@@ -1,7 +1,7 @@
 # Identity-Lifecycle-Management
 This phase demonstrates how an organization securely manages employee identities throughout the employment lifecycle using Windows Server 2019 Active Directory Domain Services (AD DS).
 
-I am simulating three real-world HR and Finance scenarios: Joiner, Mover and Leaver (JML).
+I am simulating two real-world HR and Finance scenarios: Joiner, Mover and Leaver (JML).
 The objective is not just to create and delete accounts. It is to demonstrate how IAM protects business resources, enforces least-privilege access, prevents unauthorized access and ensures employees have the correct permissions as their responsibilities change.
 
 # Program Walk-Through:
